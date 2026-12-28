@@ -1,5 +1,5 @@
 ---
-Welcome to NugNug's blog.
+Test Test
 ---
-
-## This is the place to test on how to create GitHub pages using markdown.
+Welcome to NugNug's blog.
+This is the place to test on how to create GitHub pages using markdown.
