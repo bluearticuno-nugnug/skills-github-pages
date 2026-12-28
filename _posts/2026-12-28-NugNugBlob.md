@@ -1,5 +1,5 @@
 ---
-title: "Welcome to NugNug's blog"
+title: "NugNugBlob"
 date: 2026-12-28
 ---
 
